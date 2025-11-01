@@ -1,0 +1,15 @@
+table td {
+    border: 1px solid green;
+    border-spacing: 0;
+    overflow-x:auto ;
+}
+th td { 
+    text-align: center;
+    padding: 10px;
+}
+th {
+background-color: #0a695d;
+color: beige;
+
+}
+tr:hover {background-color: rgb(96, 125, 128);}
